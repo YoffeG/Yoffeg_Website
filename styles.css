@@ -1178,3 +1178,10 @@ main {
     opacity: 1;
   }
 }
+
+.research-new {
+  color: var(--accent);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  font-size: 0.9rem;
+}

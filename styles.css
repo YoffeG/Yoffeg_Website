@@ -140,14 +140,14 @@ a {
   object-position: left center;
   pointer-events: none;
   -webkit-mask-image:
-    linear-gradient(to right, #000 0%, #000 62%, rgba(0, 0, 0, 0.72) 80%, transparent 100%),
-    linear-gradient(to bottom, #000 0%, #000 78%, rgba(0, 0, 0, 0.78) 88%, transparent 100%);
+    linear-gradient(to right, #000 0%, #000 88%, rgba(0, 0, 0, 0.95) 96%, rgba(0, 0, 0, 0.85) 100%),
+    linear-gradient(to bottom, #000 0%, #000 90%, rgba(0, 0, 0, 0.95) 97%, rgba(0, 0, 0, 0.85) 100%);
   -webkit-mask-size: 100% 100%, 100% 100%;
   -webkit-mask-repeat: no-repeat, no-repeat;
   -webkit-mask-composite: source-in;
   mask-image:
-    linear-gradient(to right, #000 0%, #000 62%, rgba(0, 0, 0, 0.72) 80%, transparent 100%),
-    linear-gradient(to bottom, #000 0%, #000 78%, rgba(0, 0, 0, 0.78) 88%, transparent 100%);
+    linear-gradient(to right, #000 0%, #000 88%, rgba(0, 0, 0, 0.95) 96%, rgba(0, 0, 0, 0.85) 100%),
+    linear-gradient(to bottom, #000 0%, #000 90%, rgba(0, 0, 0, 0.95) 97%, rgba(0, 0, 0, 0.85) 100%);
   mask-size: 100% 100%, 100% 100%;
   mask-repeat: no-repeat, no-repeat;
   mask-composite: intersect;

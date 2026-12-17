@@ -140,7 +140,7 @@ a {
   object-position: left top;
   background: #000;
   padding: 0 1rem 1.6rem 0;
-  pointer-events: none;
+  pointer-events: auto;
   -webkit-mask-image:
     linear-gradient(to right, #000 0%, #000 62%, rgba(0, 0, 0, 0.72) 80%, transparent 100%),
     linear-gradient(to bottom, #000 0%, #000 78%, rgba(0, 0, 0, 0.78) 88%, transparent 100%);
@@ -247,7 +247,21 @@ a {
   );
 }
 
+.masthead-paper {
+  display: block;
+}
+
+.masthead-paper:focus-visible .masthead-left-planet {
+  outline: 3px solid white;
+  outline-offset: -5px;
+}
+
+.masthead-inner a {
+  pointer-events: auto;
+}
+
 .masthead-inner {
+  pointer-events: none;
   position: relative;
   z-index: 3;
   display: grid;

@@ -617,6 +617,10 @@ main {
   margin: 0;
 }
 
+.molecular-media .research-image {
+  object-fit: cover;
+}
+
 .research-slot {
   min-height: 0;
   height: 100%;

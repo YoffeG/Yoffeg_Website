@@ -605,12 +605,19 @@ main {
   display: block;
 }
 
+.research-media.geant4-media {
+  aspect-ratio: 16 / 10;
+  background: white;
+}
+
+.geant4-media,
 .molecular-media {
   position: relative;
   width: 100%;
   min-width: 0;
 }
 
+.geant4-media > .research-media-link,
 .molecular-media > .research-media-link {
   position: absolute;
   inset: 0;

@@ -605,6 +605,18 @@ main {
   display: block;
 }
 
+.molecular-media {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+}
+
+.molecular-media > .research-media-link {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+}
+
 .research-slot {
   min-height: 0;
   height: 100%;

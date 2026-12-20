@@ -49,15 +49,25 @@ body{min-height:0}
  inset:0;
  z-index:-1;
  pointer-events:none;
- --art:url("assets/images/Europa-photo-hands.gif");
- border-image:var(--art) 309 0 322 0 fill / 38.577vw 0 40.2vw 0 stretch;
+ --art:url("assets/images/Europa-HD.webp");
+ border-image:var(--art) 618 0 644 0 fill / 38.577vw 0 40.2vw 0 stretch;
 }
 .ocean-scene.track {
+ overflow:hidden;
  position:fixed;
  background:var(--art) center var(--offset,0px)/100% auto no-repeat;
  border-image:none;
 }
-@media(prefers-reduced-motion:reduce){.ocean-scene{--art:url("assets/images/Europa-continuous.png")}}
+.ocean-scene video {
+  display:none;
+  width:100%;
+  height:auto;
+  aspect-ratio:1602/3924;
+  transform:translateY(var(--offset,0px));
+}
+.ocean-scene.track.playing video { display:block; }
+.ocean-scene.track.playing { background:none; }
+.ocean-scene.fallback { --art:url("assets/images/Europa-photo-hands.gif"); }
 @media(max-width:720px){
  .masthead-inner{min-height:165px;padding:1.2rem 0}
  #about{padding-top:1.5rem}

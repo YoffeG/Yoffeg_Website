@@ -1,0 +1,66 @@
+body{position:relative;isolation:isolate;background:#0e193a;--shell:min(1080px,77vw);--panel:rgba(5,14,29,.92)}
+body::before{display:none}
+.masthead{min-height:0}
+.masthead::before{
+ content:"";
+ position:absolute;
+ inset:0 0 -35%;
+ pointer-events:none;
+ background:radial-gradient(ellipse 47% 60% at 50% 35.56%,#060d21f5 3%,#07122fc9 41%,transparent 100%);
+}
+.masthead-inner{height:auto;min-height:clamp(220px,17vw,350px);padding:1.5rem 0;gap:.75rem}
+.masthead-name{font-size:clamp(3rem,5vw,5.8rem)}
+.masthead-role{color:#ffdfbe}
+.masthead-nav{margin-top:.4rem;gap:1rem}
+.masthead-nav a{padding:.6rem}
+.section-heading-centered,.news-title,.event-section h2{text-align:center}
+.section-title-nasa{text-shadow:0 1px 4px #030b1e,0 1px 12px #030b1e}
+#about{padding-top:2.7vw}
+#research{padding-top:5rem}
+#research .section-title{display:inline-block;padding:.6rem 2.2rem;background:rgba(4,15,31,.89);border-radius:2rem;margin:0}
+.news-grid{grid-template-columns:repeat(4,minmax(0,14rem))}
+.site-footer{padding:35vw 0 0}
+.footer-inner{background:#06101bd9;width:100%;padding:.9rem 5%;border:none}
+.side-panels-section{display:grid;grid-template-columns:repeat(2,minmax(0,16.5rem));justify-content:center;align-items:start;gap:1.2rem;padding-top:1.2rem}
+.repos-panel,.collabs-panel{position:static;width:auto}
+@media(max-width:1080px){body{--shell:88vw}.news-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){
+ body{--shell:90vw}
+
+ .masthead::before{background:radial-gradient(ellipse 75% 51.85% at 50% 35.56%,#061128ed 20%,#061128aa 53%,transparent)}
+ .masthead-inner{min-height:200px;width:100%;gap:.55rem}
+ .masthead-name{font-size:clamp(1.8rem,8vw,3.5rem)}
+ .masthead-nav{display:flex;justify-content:center;gap:4vw;width:auto;margin:0}
+ .masthead-nav a{padding:.6rem 0;width:auto;background:none}
+ .nasa-nav-label{font-size:clamp(.94rem,4vw,1.15rem)}
+ #about{padding-top:3rem}
+ #research{padding-top:2rem}
+ .news-grid,.side-panels-section{grid-template-columns:minmax(0,1fr)}
+}
+body{min-height:0}
+
+.site-footer{padding-top:38vw}
+.footer-inner{padding:.55rem 5%;background:linear-gradient(transparent,#030918e6);text-shadow:0 1px 4px #000;color:#fff}
+.footer-inner p{margin:0}
+
+/* A single panorama. The alternative for tall displays uses flexible open water. */
+.ocean-scene {
+ position:absolute;
+ inset:0;
+ z-index:-1;
+ pointer-events:none;
+ --art:url("assets/images/Europa-photo-hands.gif");
+ border-image:var(--art) 309 0 322 0 fill / 38.577vw 0 40.2vw 0 stretch;
+}
+.ocean-scene.track {
+ position:fixed;
+ background:var(--art) center var(--offset,0px)/100% auto no-repeat;
+ border-image:none;
+}
+@media(prefers-reduced-motion:reduce){.ocean-scene{--art:url("assets/images/Europa-continuous.png")}}
+@media(max-width:720px){
+ .masthead-inner{min-height:165px;padding:1.2rem 0}
+ #about{padding-top:1.5rem}
+ .masthead::before{background:radial-gradient(ellipse 79% 53% at 50% 34%,#061128f7 25%,#061128bf 54%,transparent)}
+ .site-footer{padding-top:40vw}
+}

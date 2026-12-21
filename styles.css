@@ -611,6 +611,7 @@ main {
 }
 
 .geant4-media,
+.powys-media,
 .molecular-media {
   position: relative;
   width: 100%;
@@ -618,6 +619,7 @@ main {
 }
 
 .geant4-media > .research-media-link,
+.powys-media > .research-media-link,
 .molecular-media > .research-media-link {
   position: absolute;
   inset: 0;
